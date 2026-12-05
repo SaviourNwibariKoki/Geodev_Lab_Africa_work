@@ -12,3 +12,8 @@ __pycache__/
 # Week 13 generated geospatial outputs
 month-03/week-13/outputs/*.gpkg
 month-03/week-13/outputs_my_batch/*.gpkg
+
+# Week 14 generated outputs and local raster input
+month-03/week-14/outputs/*.tif
+month-03/week-14/outputs/*.tiff
+data/port_harcourt_scene_2024-01-15.tif

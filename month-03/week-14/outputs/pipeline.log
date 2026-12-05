@@ -1,0 +1,10 @@
+2026-12-05 21:12:40,764 | INFO | START question=which Port Harcourt settlement blocks combine building density, facility proximity, and vegetation signal?
+2026-12-05 21:12:40,870 | INFO | INPUT polygons=130 points=3 table_rows=130 crs=EPSG:32632
+2026-12-05 21:12:40,886 | INFO | RASTER prepared local deterministic teaching scene: port_harcourt_scene_2024-01-15.tif
+2026-12-05 21:12:40,902 | INFO | STAGE spatial indicators=area_ha,building_density_per_ha,nearest_facility_m,facility_within_2000m
+2026-12-05 21:12:41,072 | INFO | STAGE raster indicator=mean_ndvi bands=red,nir
+2026-12-05 21:12:41,073 | WARNING | CHECK NDVI contains missing or out-of-range values
+2026-12-05 21:12:41,073 | INFO | CHECK complete rows=130 invalid_geometries=0 missing_ndvi=4
+2026-12-05 21:12:42,951 | INFO | MAP indicator=mean_ndvi legend=present
+2026-12-05 21:12:44,505 | INFO | OUTPUT gpkg=port_harcourt_indicators.gpkg csv=port_harcourt_indicators.csv map=port_harcourt_indicators.png
+2026-12-05 21:12:44,505 | INFO | COMPLETE rows=130 indicators=area_ha,building_density_per_ha,nearest_facility_m,facility_within_2000m,mean_ndvi

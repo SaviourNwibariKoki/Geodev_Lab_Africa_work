@@ -112,3 +112,8 @@ The idea that finally clicked for me this month was separating a task into small
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32632 and measured settlement area, nearest-road distance, and 2 km facility reach. See the [Week 11 README](month-03/week-11/README.md).
 - Week 12: Rasters. Computed NDVI for Port Harcourt and summarised it per settlement polygon. See the [Week 12 README](month-03/week-12/README.md).
 - Week 13: Batch processing. `my_batch.py` processes Port Harcourt settlement and facility coordinate CSVs for every file in a folder and logs each run, including a deliberate missing-coordinate failure. See the [Week 13 README](month-03/week-13/README.md).
+- Week 14: Pipeline. One command builds area, building density, nearest-facility distance, facility reach, and mean NDVI indicators for Port Harcourt settlement blocks. See the [Month 3 overview](month-03/README.md).
+
+### Month 3 reflection
+
+The idea that finally clicked for me this month was breaking a full GIS question into small functions and then connecting those functions in one reproducible pipeline. I am still improving my confidence with raster alignment and understanding exactly why some polygons have no valid raster cells. My pipeline shows that 62 of 130 mapped settlement blocks are within two kilometres of the three mapped facilities, while four blocks need a raster-coverage warning before their NDVI can be interpreted. It also showed me that automation makes both useful results and data limitations visible in the same run.
