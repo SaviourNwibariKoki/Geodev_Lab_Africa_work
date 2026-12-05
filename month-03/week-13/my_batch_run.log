@@ -1,0 +1,4 @@
+2026-12-05 21:05:47,311 | ERROR | FAILURE file=deliberate_failure.csv error=missing coordinate columns: expected longitude/latitude
+2026-12-05 21:05:47,371 | INFO | SUCCESS file=port_harcourt_facilities.csv features=3 port_harcourt_facilities.gpkg layer=Port_Harcourt_Facilities
+2026-12-05 21:05:47,384 | INFO | SUCCESS file=port_harcourt_settlements.csv features=130 port_harcourt_settlements.gpkg layer=Port_Harcourt_Settlements
+2026-12-05 21:05:47,385 | INFO | BATCH COMPLETE files=3 successes=2 failures=1

@@ -1,0 +1,3 @@
+2026-12-05 21:05:46,714 | INFO | SUCCESS file=port_harcourt_facilities.csv features=3 port_harcourt_facilities.gpkg layer=Port_Harcourt_Facilities
+2026-12-05 21:05:46,727 | INFO | SUCCESS file=port_harcourt_settlements.csv features=130 port_harcourt_settlements.gpkg layer=Port_Harcourt_Settlements
+2026-12-05 21:05:46,728 | INFO | BATCH COMPLETE files=2 successes=2 failures=0

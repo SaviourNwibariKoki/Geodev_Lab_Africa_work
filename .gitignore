@@ -8,3 +8,7 @@ __pycache__/
 *.jp2
 *.hdf
 *.h5
+
+# Week 13 generated geospatial outputs
+month-03/week-13/outputs/*.gpkg
+month-03/week-13/outputs_my_batch/*.gpkg

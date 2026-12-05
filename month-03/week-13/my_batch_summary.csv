@@ -1,0 +1,4 @@
+file,status,features,message
+deliberate_failure.csv,failure,0,missing coordinate columns: expected longitude/latitude
+port_harcourt_facilities.csv,success,3,port_harcourt_facilities.gpkg layer=Port_Harcourt_Facilities
+port_harcourt_settlements.csv,success,130,port_harcourt_settlements.gpkg layer=Port_Harcourt_Settlements

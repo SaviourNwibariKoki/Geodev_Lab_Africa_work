@@ -111,3 +111,4 @@ The idea that finally clicked for me this month was separating a task into small
 - Week 10: GeoPandas. Loaded, checked, joined and mapped my Port Harcourt settlement layer in code. See the [Week 10 README](month-03/week-10/README.md).
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32632 and measured settlement area, nearest-road distance, and 2 km facility reach. See the [Week 11 README](month-03/week-11/README.md).
 - Week 12: Rasters. Computed NDVI for Port Harcourt and summarised it per settlement polygon. See the [Week 12 README](month-03/week-12/README.md).
+- Week 13: Batch processing. `my_batch.py` processes Port Harcourt settlement and facility coordinate CSVs for every file in a folder and logs each run, including a deliberate missing-coordinate failure. See the [Week 13 README](month-03/week-13/README.md).
